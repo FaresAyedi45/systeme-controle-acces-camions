@@ -265,7 +265,7 @@ python systeme_complet_final.py
 
 ## 👨‍💻 Auteurs
 
-**Selim Ghouaiel & Afrse Ayedi**  
+**Selim Ghouaiel & Fares Ayedi**  
 École Nationale d'Électronique et des Télécommunications de Sfax  
 Année Académique: 2024-2025
 
