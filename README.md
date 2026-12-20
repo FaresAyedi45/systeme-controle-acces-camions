@@ -267,7 +267,7 @@ python systeme_complet_final.py
 
 **Selim Ghouaiel & Fares Ayedi**  
 École Nationale d'Électronique et des Télécommunications de Sfax  
-Année Académique: 2024-2025
+Année Académique: 2026-2027
 
 ---
 
